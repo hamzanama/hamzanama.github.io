@@ -64,6 +64,7 @@ A student-run science-writing platform I co-founded, providing mentorship and pu
 ## Selected Presentations, Talks, and Interviews
 
 ### 2026
+- **[Quantum in Pictures](https://qacademy.fqxi.org/sign-up-to-quantum-in-pictures)** – Free online course, FQxI QAcademy (online)
 - **Mathematics in the Age of AI** – National STEM School, Pakistan (online)
 - **A Gentle Introduction to the ZXW Calculus (and what you can do with it)** – University of Hertfordshire, UK
 - **What Comes Next: After Quantum in Pictures** – University of Hertfordshire, UK
