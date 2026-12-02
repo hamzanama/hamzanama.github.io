@@ -56,6 +56,7 @@ I will update it regularly. Happy to receive recommendations for the list.
 - Jeremy Avigad, <a href="https://arxiv.org/abs/2608.23218" style="color:#0076df !important">What is mathematics now, and what should it be?</a>.
 - Sergiu Klainerman, <a href="https://arxiv.org/abs/2610.29713" style="color:#0076df !important">Will AI kill us all—or just make mathematicians obsolete?</a>.
 - Ben Green, <a href="https://www.lrb.co.uk/blog/2026/december/unnatural-maths" style="color:#0076df !important">Unnatural Maths</a>.
+- Nadim Kobeissi, <a href="https://www.linkedin.com/pulse/academia-surrendering-its-intellectual-autonomy-nadim-kobeissi-2i1uc/" style="color:#0076df !important">Academia is surrendering its intellectual autonomy</a>.
 
 ## Earlier
 
