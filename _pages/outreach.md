@@ -64,7 +64,7 @@ A student-run science-writing platform I co-founded, providing mentorship and pu
 ## Selected Presentations, Talks, and Interviews
 
 ### 2026
-- **[Quantum Picturalism and Quantum-Ready Education: An Opportunity for the Muslim World](/assets/pdf/icesco-2026-slides.pdf)** – ICESCO–UIR Symposium on Quantum Technologies, International University of Rabat, Morocco (online)
+- **Quantum Picturalism and Quantum-Ready Education: An Opportunity for the Muslim World** – ICESCO–UIR Symposium on Quantum Technologies, International University of Rabat, Morocco (online)
 - **[Quantum in Pictures](https://qacademy.fqxi.org/sign-up-to-quantum-in-pictures)** – Free online course, FQxI QAcademy (online)
 - **Mathematics in the Age of AI** – National STEM School, Pakistan (online)
 - **A Gentle Introduction to the ZXW Calculus (and what you can do with it)** – University of Hertfordshire, UK
