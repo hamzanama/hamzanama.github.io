@@ -57,6 +57,8 @@ I will update it regularly. Happy to receive recommendations for the list.
 - Sergiu Klainerman, <a href="https://arxiv.org/abs/2610.29713" style="color:#0076df !important">Will AI kill us all—or just make mathematicians obsolete?</a>.
 - Ben Green, <a href="https://www.lrb.co.uk/blog/2026/december/unnatural-maths" style="color:#0076df !important">Unnatural Maths</a>.
 - Nadim Kobeissi, <a href="https://www.linkedin.com/pulse/academia-surrendering-its-intellectual-autonomy-nadim-kobeissi-2i1uc/" style="color:#0076df !important">Academia is surrendering its intellectual autonomy</a>.
+- Silvia De Toffoli and Eamon Duede, <a href="https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749" style="color:#0076df !important">AI's Riemann "proof" is a proof in name only</a>.
+
 
 ## Earlier
 
