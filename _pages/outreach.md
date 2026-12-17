@@ -64,6 +64,7 @@ A student-run science-writing platform I co-founded, providing mentorship and pu
 ## Selected Presentations, Talks, and Interviews
 
 ### 2026
+- **[A Pursuit of Science: In Lahore and Oxford](https://www.youtube.com/watch?v=cL-PB4ATQNY)** – Scholar Bridge Society, COMSATS Islamabad (online)
 - **Quantum Picturalism and Quantum-Ready Education: An Opportunity for the Muslim World** – ICESCO–UIR Symposium on Quantum Technologies, International University of Rabat, Morocco (online)
 - **[Quantum in Pictures](https://qacademy.fqxi.org/sign-up-to-quantum-in-pictures)** – Free online course, FQxI QAcademy (online)
 - **Mathematics in the Age of AI** – National STEM School, Pakistan (online)
