@@ -90,6 +90,7 @@ I have started adding audio and video materials.
 
 ## Multimedia
 
+- Alain Goriely, <a href="https://youtu.be/gnOr9TbViPk" style="color:#0076df !important">The day mathematics changed: the AI crisis </a>, Oxford Mathematics Public Lecture, YouTube, 17th December 2026.
 - Steven Strogatz in conversation with Grant Sanderson, <a href="https://www.youtube.com/watch?v=xUSznTR2cwc" style="color:#0076df !important">Steven Strogatz on the Humanity of Math</a>, 3b1b Podcast, YouTube, 27 October 2026.
 - Grant Sanderson, <a href="https://www.youtube.com/watch?v=LKrwhjOI8Nc" style="color:#0076df !important">There's never been a better time to go into math</a>, 3Blue1Brown, YouTube, 16 October 2026.
 - Cédric Villani in conversation with Takahiro Anno, <a href="https://www.youtube.com/watch?v=Pw6T73an83g" style="color:#0076df !important">AI and mathematics: OpenAI's announcement and the mathematicians' statement</a>, YouTube, 16 October 2026.
