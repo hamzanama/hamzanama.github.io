@@ -51,8 +51,8 @@ I will update it regularly. Happy to receive recommendations for the list.
 - Nestor Guillen, <a href="https://birdsnfrogs.github.io/2026/09/12/Felix_qui_potuit_rerum_cognoscere_causas.html" style="color:#0076df !important">Happy, those able to know the causes of things</a>.
 - David Bessis, <a href="https://davidbessis.substack.com/p/beyond-the-theorem-economy" style="color:#0076df !important">Beyond the theorem economy</a>.
 - Richard DeMillo and Richard Lipton, <a href="https://arxiv.org/abs/2611.31286" style="color:#0076df !important">The Industrialization of Noise: Why Automated Proof-Solving is the Same Old Dead End</a>.
-- Eugenia Cheng, <a href="URL" style="color:#0076df !important">Anthropic's answer to a 167-year-old mystery isn't mathematics at all</a>.
-- Gaia Carenini, <a href="URL" style="color:#0076df !important">The Right to Think</a>.
+- Eugenia Cheng, <a href="https://observer.co.uk/news/opinion-and-ideas/article/anthropics-answer-to-a-167-year-old-mystery-isnt-mathematics-at-all" style="color:#0076df !important">Anthropic's answer to a 167-year-old mystery isn't mathematics at all</a>.
+- Gaia Carenini, <a href="https://proofsandprompts.com/2026/11/19/the-right-to-think/" style="color:#0076df !important">The Right to Think</a>.
 - Jeremy Avigad, <a href="https://arxiv.org/abs/2608.23218" style="color:#0076df !important">What is mathematics now, and what should it be?</a>.
 - Sergiu Klainerman, <a href="https://arxiv.org/abs/2610.29713" style="color:#0076df !important">Will AI kill us all—or just make mathematicians obsolete?</a>.
 - Ben Green, <a href="https://www.lrb.co.uk/blog/2026/december/unnatural-maths" style="color:#0076df !important">Unnatural Maths</a>.
@@ -67,7 +67,7 @@ I will update it regularly. Happy to receive recommendations for the list.
 
 ## Shorter Pieces
 
-- Francesco Maggi, <a href="https://x.com/Frances01896069/status/..." style="color:#0076df !important">"I am learning how to use AI in math research…"</a>, post on X, 24 November 2026.
+- Francesco Maggi, <a href="https://x.com/Frances01896069/status/2125295814452863232" style="color:#0076df !important">"I am learning how to use AI in math research…"</a>, post on X, 24 November 2026.
 - Bob Coecke, <a href="https://www.linkedin.com/feed/update/urn:li:activity:7530721794371026944/" style="color:#0076df !important">"Track A vs Track B: who gets eaten by the shark?"</a>, post on LinkedIn, 23 November 2026.
 - David Bessis, <a href="https://x.com/davidbessis/status/2109602625184309658" style="color:#0076df !important">"10 remarks on AI and math…"</a>, post on X, 12 October 2026.
 - Daniel Litt, <a href="https://x.com/littmath/status/2109481266613764284" style="color:#0076df !important">"Apart from general awkwardness…"</a>, post on X, 12 October 2026.
@@ -91,6 +91,7 @@ I have started adding audio and video materials.
 ## Multimedia
 
 - Alain Goriely, <a href="https://youtu.be/gnOr9TbViPk" style="color:#0076df !important">The day mathematics changed: the AI crisis </a>, Oxford Mathematics Public Lecture, YouTube, 17th December 2026.
+- Ben Green and James Maynard with Jan Obłój, <a href="https://www.youtube.com/watch?v=2GsuvsEg28o" style="color:#0076df !important">Oxford Mathematics in Conversation on AI</a>, Oxford Mathematics, YouTube, November 2026.
 - Steven Strogatz in conversation with Grant Sanderson, <a href="https://www.youtube.com/watch?v=xUSznTR2cwc" style="color:#0076df !important">Steven Strogatz on the Humanity of Math</a>, 3b1b Podcast, YouTube, 27 October 2026.
 - Grant Sanderson, <a href="https://www.youtube.com/watch?v=LKrwhjOI8Nc" style="color:#0076df !important">There's never been a better time to go into math</a>, 3Blue1Brown, YouTube, 16 October 2026.
 - Cédric Villani in conversation with Takahiro Anno, <a href="https://www.youtube.com/watch?v=Pw6T73an83g" style="color:#0076df !important">AI and mathematics: OpenAI's announcement and the mathematicians' statement</a>, YouTube, 16 October 2026.
@@ -99,5 +100,4 @@ I have started adding audio and video materials.
 - Steven Strogatz, <a href="https://www.youtube.com/watch?v=LfGenpmOjDQ" style="color:#0076df !important">When A.I. Comes for Your Purpose in Life</a>, <em>The Daily</em>, New York Times, 13 October 2026.
 - Tristan Buckmaster, <a href="https://www.youtube.com/watch?v=Mzbtj5nkMXI" style="color:#0076df !important">The Buckmaster Interview (Navier-Stokes)</a>, Numberphile, YouTube, 29 September 2026.
 - Hugo Duminil-Copin and Emmanuel Sander, <a href="https://www.youtube.com/watch?v=tQP3D9TRuxo" style="color:#0076df !important">On the Other Side of the Blackboard: Mathematics with a Human Face</a> (in French, auto-dubbed), Université de Genève, YouTube, 16 September 2026.
-- Ben Green and James Maynard with Jan Obłój, <a href="URL" style="color:#0076df !important">Oxford Mathematics in Conversation on AI</a>, Oxford Mathematics, YouTube, November 2026.
 
