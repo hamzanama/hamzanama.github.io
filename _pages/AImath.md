@@ -58,7 +58,7 @@ I will update it regularly. Happy to receive recommendations for the list.
 - Ben Green, <a href="https://www.lrb.co.uk/blog/2026/december/unnatural-maths" style="color:#0076df !important">Unnatural Maths</a>.
 - Nadim Kobeissi, <a href="https://www.linkedin.com/pulse/academia-surrendering-its-intellectual-autonomy-nadim-kobeissi-2i1uc/" style="color:#0076df !important">Academia is surrendering its intellectual autonomy</a>.
 - Silvia De Toffoli and Eamon Duede, <a href="https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749" style="color:#0076df !important">AI's Riemann "proof" is a proof in name only</a>.
-
+- Terence Tsui Ho Lung, <a href="https://tthl.substack.com/p/the-heroic-era-of-mathematics-has" style="color:#0076df !important">The Heroic Era of Mathematics has ended in 2026. What's next, the Dark Age or the Renaissance?</a>
 
 ## Earlier
 
