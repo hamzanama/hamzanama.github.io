@@ -63,6 +63,7 @@ I will update it regularly. Happy to receive recommendations for the list.
 ## Earlier
 
 - William P. Thurston, <a href="https://arxiv.org/pdf/math/9404236" style="color:#0076df !important">On Proof and Progress in Mathematics</a>, 1994.
+- Akshay Venkatesh, <a href="https://doi.org/10.1090/bull/1834" style="color:#0076df !important">Some thoughts on automation and mathematical research</a>, 2024.
 - David Bessis, <a href="https://davidbessis.substack.com/p/weve-been-wrong-about-math-for-2300" style="color:#0076df !important">We've been wrong about math for 2300 years</a>.
 
 ## Shorter Pieces
