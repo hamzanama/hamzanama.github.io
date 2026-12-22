@@ -63,8 +63,8 @@ I will update it regularly. Happy to receive recommendations for the list.
 ## Earlier
 
 - William P. Thurston, <a href="https://arxiv.org/pdf/math/9404236" style="color:#0076df !important">On Proof and Progress in Mathematics</a>, 1994.
-- Akshay Venkatesh, <a href="https://doi.org/10.1090/bull/1834" style="color:#0076df !important">Some thoughts on automation and mathematical research</a>, 2024.
-- David Bessis, <a href="https://davidbessis.substack.com/p/weve-been-wrong-about-math-for-2300" style="color:#0076df !important">We've been wrong about math for 2300 years</a>.
+- Akshay Venkatesh, <a href="https://doi.org/10.1090/bull/1834" style="color:#0076df !important">Some thoughts on automation and mathematical research</a>, 2022.
+- David Bessis, <a href="https://davidbessis.substack.com/p/weve-been-wrong-about-math-for-2300" style="color:#0076df !important">We've been wrong about math for 2300 years</a>, 2024.
 
 ## Shorter Pieces
 
@@ -91,6 +91,7 @@ I have started adding audio and video materials.
 
 ## Multimedia
 
+- Akshay Venkatesh, <a href="https://www.youtube.com/watch?v=RznzC3vDtaY" style="color:#0076df !important">When AI solves problems, what is a proof worth?</a>, The Hindu, YouTube, 22nd December 2026.
 - Alain Goriely, <a href="https://youtu.be/gnOr9TbViPk" style="color:#0076df !important">The day mathematics changed: the AI crisis </a>, Oxford Mathematics Public Lecture, YouTube, 17th December 2026.
 - Ben Green and James Maynard with Jan Obłój, <a href="https://www.youtube.com/watch?v=2GsuvsEg28o" style="color:#0076df !important">Oxford Mathematics in Conversation on AI</a>, Oxford Mathematics, YouTube, November 2026.
 - Steven Strogatz in conversation with Grant Sanderson, <a href="https://www.youtube.com/watch?v=xUSznTR2cwc" style="color:#0076df !important">Steven Strogatz on the Humanity of Math</a>, 3b1b Podcast, YouTube, 27 October 2026.
