@@ -65,7 +65,7 @@ The idea is Bob Coecke's. A team at Oxford and Quantinuum turned it into [a prog
     {% include figure.liquid loading="lazy" path="assets/img/qip/physics-in-action.jpg" class="img-fluid rounded z-depth-1" caption="Physics in Action, London, 2023." %}
   </div>
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="lazy" path="assets/img/qip/teleportation-art.jpg" class="img-fluid rounded z-depth-1" caption="Quantum teleportation as textile art." %}
+    {% include figure.liquid loading="lazy" path="assets/img/qip/teleportation-art.jpg" class="img-fluid rounded z-depth-1" caption="Entangled Threads: Quantum Teleportation, by Nicola Green." %}
   </div>
 </div>
 
@@ -83,6 +83,19 @@ Want it at your school? [Write to me](/).
 - [Making the quantum world accessible to young learners through Quantum Picturalism](https://arxiv.org/abs/2504.01013). arXiv, 2025.
 - [High schoolers excel at Oxford quantum course using pictorial mathematics](https://doi.org/10.1088/1742-6596/3189/1/012008). J. Phys.: Conf. Ser., 2026.
 - [Beyond symbolic algebra with quantum picturalism](https://doi.org/10.3389/fcogn.2026.1790789). Frontiers in Cognition, 2026.
+
+#### In the media
+
+- [Can a 16-year-old really understand quantum teleportation?](https://physicsworld.com/a/can-a-16-year-old-really-understand-quantum-teleportation/) Physics World, 2026.
+- [How pictures can help school students learn quantum physics](https://physicsworld.com/a/how-pictures-can-help-school-students-learn-quantum-physics/). Physics World, 2026.
+- [Physics programme highly commended in VC Awards 2026](https://www.physics.ox.ac.uk/news/physics-programme-highly-commended-vc-awards-2026). Department of Physics, Oxford, 2026.
+- [Picturing the Future Quantum Workforce](https://thequantuminsider.com/2025/04/04/picturing-the-future-quantum-workforce-visual-thinking-may-help-break-quantum-education-barrier/). The Quantum Insider, 2025.
+- [Quantum Picturalism: An Experimental Study](https://qspace.fqxi.org/news/165298/quantum-picturalism-an-experimental-study). FQxI, 2025.
+- [KSS presents a training course "Quantum Physics in Pictures"](https://khwarizmi.org/event/kss-training-course-quantum-physics-in-pictures/). Khwarizmi Science Society, 2025.
+- [Hamza Waseem wins MPLS Public Engagement Award](https://www.physics.ox.ac.uk/news/hamza-waseem-wins-mpls-public-engagement-award). Department of Physics, Oxford, 2024.
+- [Physicist Bob Coecke: 'It's easier to convince kids than adults about quantum mechanics'](https://www.theguardian.com/science/2023/dec/16/physicist-bob-coecke-its-easier-to-convince-kids-than-adults-about-quantum-mechanics). The Guardian, 2023.
+- [Everyone can learn quantum now, even at a cutting-edge level](https://medium.com/quantinuum/everyone-can-learn-quantum-now-even-at-a-cutting-edge-level-and-we-have-the-test-scores-to-prove-49e7fdc5c509). Quantinuum, 2023.
+- [Entangled Threads: Quantum Teleportation](https://www.nicolagreen.com/muhammad-hamza-waseem). Artwork by Nicola Green, 2023.
 
 #### Talks, lectures and courses
 
@@ -112,7 +125,7 @@ Want it at your school? [Write to me](/).
 **2023**
 
 - Quantum Physics with Pictures. STEMx, Pakistan Innovation Foundation (online).
-- [Quantum in Pictures](https://www.youtube.com/watch?v=LBkjv0isFHc). [Physics in Action](https://educationinaction.org.uk/study-day/physics-in-action-6-12-2023/), Emmanuel Centre, London.
+- Quantum in Pictures. [Physics in Action](https://educationinaction.org.uk/study-day/physics-in-action-6-12-2023/), Emmanuel Centre, London.
 - Quantum in Pictures: A Masterclass. [Royal Institution Masterclasses](https://www.cs.ox.ac.uk/CSRIMasterclasses/).
 - [Quantum in Pictures](https://pintofscience.co.uk/event/quantum-in-pictures-oxford). Pint of Science Festival, Oxford.
 - [Picturing Interpretations of Quantum Physics](https://www.youtube.com/watch?v=t93canaOS6g). University of Graz, Austria.
@@ -125,7 +138,7 @@ Want it at your school? [Write to me](/).
 **2020–2021**
 
 - [How to Draw Quantum Physics](https://www.facebook.com/theblackholeislamabad/videos/612285356912519/). The Black Hole, Islamabad.
-- [Quantum Physics With Pictures Only](https://khwarizmi.org/event/quantum-theory-with-pictures-only/). Khwarizmi Science Society.
+- [Quantum Theory with Pictures Only](https://www.youtube.com/watch?v=LBkjv0isFHc). Khwarizmi Science Society (online).
 
 **Also**
 
